@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User Guide - Markers</title>
+    <meta
+      name="description"
+      content="Learn how to highlight text, comment on webpages, and read the Markers toolbar icons."
+    >
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      .guide {
+        max-width: 54rem;
+        margin: 0 auto;
+        padding: clamp(2rem, 8vw, 6rem);
+      }
+
+      .guide h1 {
+        max-width: 12ch;
+        font-size: clamp(3rem, 9vw, 5rem);
+      }
+
+      .guide h2 {
+        margin: 3rem 0 0.75rem;
+        font-size: 1.5rem;
+        line-height: 1.2;
+      }
+
+      .guide p,
+      .guide li {
+        color: var(--muted);
+      }
+
+      .guide li + li {
+        margin-top: 0.65rem;
+      }
+
+      .guide strong {
+        color: var(--ink);
+      }
+
+      .note {
+        margin: 1.5rem 0 0;
+        padding: 1rem 1.15rem;
+        border-left: 0.25rem solid var(--accent);
+        background: rgb(30 113 98 / 7%);
+      }
+
+      .icon-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+        margin: 1.5rem 0 0;
+      }
+
+      .icon-card {
+        padding: 1.25rem;
+        border: 1px solid #ddd9d0;
+        border-radius: 1rem;
+        background: #fff;
+      }
+
+      .icon-card img {
+        display: block;
+        width: 4rem;
+        height: 4rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .icon-card h3 {
+        margin: 0 0 0.4rem;
+        font-size: 1.05rem;
+      }
+
+      .icon-card p {
+        margin: 0;
+        font-size: 0.95rem;
+      }
+
+      @media (max-width: 640px) {
+        .icon-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .icon-card {
+          display: grid;
+          grid-template-columns: 4rem 1fr;
+          gap: 0 1rem;
+        }
+
+        .icon-card img {
+          grid-row: 1 / span 2;
+          margin: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="guide" aria-labelledby="title">
+      <p class="eyebrow">Markers</p>
+      <h1 id="title">Quick start guide</h1>
+      <p class="lede">
+        Highlight text on a webpage, attach a comment, and discuss it with other
+        Markers users.
+      </p>
+
+      <h2>Set up your account</h2>
+      <ol>
+        <li>Click the Markers highlighter icon in your browser toolbar.</li>
+        <li>
+          Enter your email address and password, then click <strong>Sign up</strong>.
+          If prompted, confirm your email before signing in.
+        </li>
+        <li>
+          Open <strong>Settings</strong>, choose the user name that will appear
+          beside your comments, and click <strong>Save</strong>.
+        </li>
+      </ol>
+      <p class="note">
+        Signing in syncs your markers and shares your comments with other users.
+        Without an account, your markers stay in that browser.
+      </p>
+
+      <h2>Add a comment</h2>
+      <ol>
+        <li>
+          Open an article and click the Markers icon to activate Markers on the
+          page.
+        </li>
+        <li>Select the text you want to discuss.</li>
+        <li>
+          Click the <strong>Comment</strong> button near the lower-right corner.
+        </li>
+        <li>Type your comment in the prompt and submit it.</li>
+      </ol>
+      <p>
+        Markers highlights the selected text in yellow and opens its comment
+        panel.
+      </p>
+
+      <h2>Read comments and reply</h2>
+      <ul>
+        <li>
+          Click the Markers icon, then click <strong>Open page markers</strong>
+          to see all comments on the current article.
+        </li>
+        <li>
+          Click any yellow highlight in the article to open its comment. Click
+          the same highlight again to close it.
+        </li>
+        <li>
+          Click <strong>Reply</strong> beneath a comment to join the conversation.
+        </li>
+        <li>
+          Open the Markers popup to find your five most recently commented
+          articles.
+        </li>
+      </ul>
+
+      <h2>What the toolbar colors mean</h2>
+      <div class="icon-grid">
+        <article class="icon-card">
+          <img
+            src="highlighter-yellow.png"
+            alt="Yellow Markers highlighter icon"
+            width="128"
+            height="128"
+          >
+          <h3>Yellow: No comments yet</h3>
+          <p>
+            Markers found no saved comments for this page. Click the icon to
+            activate Markers and add the first one.
+          </p>
+        </article>
+        <article class="icon-card">
+          <img
+            src="highlighter-red.png"
+            alt="Red Markers highlighter icon"
+            width="128"
+            height="128"
+          >
+          <h3>Red: Comments available</h3>
+          <p>
+            The page has comments, but Markers has not loaded them into the page.
+            Click the icon to load them.
+          </p>
+        </article>
+        <article class="icon-card">
+          <img
+            src="highlighter-green.png"
+            alt="Green Markers highlighter icon"
+            width="128"
+            height="128"
+          >
+          <h3>Green: Comments loaded</h3>
+          <p>
+            Markers has loaded the page's comments. Read the yellow highlights
+            or add another comment.
+          </p>
+        </article>
+      </div>
+      <p class="note">
+        Highlights inside an article are always yellow. The toolbar icon changes
+        color only to show the status of the current page.
+      </p>
+
+      <h2>If Markers does not appear</h2>
+      <p>
+        Markers works on regular webpages. Browsers block extensions on some
+        protected pages, including browser settings and extension-store pages.
+        If Markers does not load on an article, refresh the page and click the
+        Markers icon again.
+      </p>
+
+      <a class="back-link" href="index.html">Back to Markers</a>
+    </main>
+  </body>
+</html>
