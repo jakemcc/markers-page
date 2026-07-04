@@ -36,6 +36,39 @@ body {
   text-align: center;
 }
 
+.policy {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 8vw, 6rem);
+}
+
+.policy h1 {
+  font-size: clamp(2.75rem, 9vw, 5rem);
+}
+
+.policy h2 {
+  font-size: 1.4rem;
+  line-height: 1.2;
+  margin: 2.5rem 0 0.75rem;
+}
+
+.policy p,
+.policy li {
+  color: var(--muted);
+}
+
+.policy li + li {
+  margin-top: 0.75rem;
+}
+
+.policy strong {
+  color: var(--ink);
+}
+
+.back-link {
+  display: inline-block;
+}
+
 .hero {
   align-items: center;
   display: grid;
